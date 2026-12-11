@@ -42,13 +42,17 @@ namespace Diakok_JSON_RB
                 telefonTípusComboBox.Text);
 
             diakok.Add(uj);
+            kiiras();
+        }
+        private void kiiras()
+        {
             dataGrid.Items.Refresh();
             var options = new JsonSerializerOptions
             {
                 WriteIndented = true,
                 Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
             };
-            string fajlba =JsonSerializer.Serialize(diakok, options);
+            string fajlba = JsonSerializer.Serialize(diakok, options);
             File.WriteAllText("diakok.json", fajlba);
         }
 
@@ -57,14 +61,7 @@ namespace Diakok_JSON_RB
             if(dataGrid.SelectedItem is Diak selectedDiak)
             {
                 diakok.Remove(selectedDiak);
-                dataGrid.Items.Refresh();
-                var options = new JsonSerializerOptions
-                {
-                    WriteIndented = true,
-                    Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
-                };
-                string fajlba = JsonSerializer.Serialize(diakok, options);
-                File.WriteAllText("diakok.json", fajlba);
+                kiiras();
             }
         }
     }
