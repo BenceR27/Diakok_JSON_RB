@@ -9,24 +9,29 @@ namespace Diakok_JSON_RB
     public class Nev
     {
 
-        public string Keresztnev { get; set; }
-        public string Vezeteknev { get; set; }
-        public Nev(string keresztnev, string vezeteknev)
+        public string keresztnév { get; set; }
+        public string vezetéknév { get; set; }
+
+        public override string ToString()
         {
-            Keresztnev = keresztnev;
-            Vezeteknev = vezeteknev;
+            return vezetéknév + " " + keresztnév;
+        }
+        public Nev(string keresztnév, string vezetéknév)
+        {
+            this.keresztnév = keresztnév;
+            this.vezetéknév = vezetéknév;
         }
     }   
     public class Diak
     {
 
         /*    {
-"név": { "keresztnév": "Anna", "vezetéknév": "Nagy" },
-"telefonszám": "+36301234567",
-"emailcím": "anna.nagy@example.com",
-"zsebpénz": 5000,
-"telefonTípus": "android"
-}*/
+        "név": { "keresztnév": "Anna", "vezetéknév": "Nagy" },
+        "telefonszám": "+36301234567",
+        "emailcím": "anna.nagy@example.com",
+        "zsebpénz": 5000,
+        "telefonTípus": "android"
+        }*/
         public Nev név { get; set; }
         public string telefonszám { get; set; }
         public string emailcím { get; set; }
