@@ -31,5 +31,19 @@ namespace Diakok_JSON_RB
             dataGrid.ItemsSource = diakok;
 
         }
+
+        private void hozzaada(object sender, RoutedEventArgs e)
+        {
+            Diak uj = new Diak(new Nev(keresztnévTextBox.Text,vezetéknévTextBox.Text), 
+                telefonszámTextBox.Text, 
+                emailcímTextBox.Text, 
+                int.Parse(zsebpénzTextBox.Text),
+                telefonTípusComboBox.Text);
+
+            diakok.Add(uj);
+            dataGrid.Items.Refresh();
+            string fajlba =JsonSerializer.Serialize(diakok);
+            File.WriteAllText("diakok.json", fajlba);
+        }
     }
 }
