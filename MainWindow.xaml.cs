@@ -10,6 +10,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 using System.Text.Json;
+using System.Text.Encodings.Web;
 
 namespace Diakok_JSON_RB
 {
@@ -42,7 +43,12 @@ namespace Diakok_JSON_RB
 
             diakok.Add(uj);
             dataGrid.Items.Refresh();
-            string fajlba =JsonSerializer.Serialize(diakok);
+            var options = new JsonSerializerOptions
+            {
+                WriteIndented = true,
+                Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping
+            };
+            string fajlba =JsonSerializer.Serialize(diakok, options);
             File.WriteAllText("diakok.json", fajlba);
         }
     }

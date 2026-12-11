@@ -1,1 +1,112 @@
-[{"n\u00E9v":{"keresztn\u00E9v":"Anna","vezet\u00E9kn\u00E9v":"Nagy"},"telefonsz\u00E1m":"\u002B36301234567","emailc\u00EDm":"anna.nagy@example.com","zsebp\u00E9nz":5000,"telefonT\u00EDpus":"android"},{"n\u00E9v":{"keresztn\u00E9v":"Bence","vezet\u00E9kn\u00E9v":"Kov\u00E1cs"},"telefonsz\u00E1m":"\u002B36304567890","emailc\u00EDm":"bence.kovacs@example.com","zsebp\u00E9nz":7000,"telefonT\u00EDpus":"iphone"},{"n\u00E9v":{"keresztn\u00E9v":"Csenge","vezet\u00E9kn\u00E9v":"T\u00F3th"},"telefonsz\u00E1m":"\u002B36307894561","emailc\u00EDm":"csenge.toth@example.com","zsebp\u00E9nz":4000,"telefonT\u00EDpus":"android"},{"n\u00E9v":{"keresztn\u00E9v":"D\u00E1vid","vezet\u00E9kn\u00E9v":"Szab\u00F3"},"telefonsz\u00E1m":"\u002B36306543210","emailc\u00EDm":"david.szabo@example.com","zsebp\u00E9nz":6000,"telefonT\u00EDpus":"iphone"},{"n\u00E9v":{"keresztn\u00E9v":"Eszter","vezet\u00E9kn\u00E9v":"Horv\u00E1th"},"telefonsz\u00E1m":"\u002B36309876543","emailc\u00EDm":"eszter.horvath@example.com","zsebp\u00E9nz":8000,"telefonT\u00EDpus":"android"},{"n\u00E9v":{"keresztn\u00E9v":"Ferenc","vezet\u00E9kn\u00E9v":"Varga"},"telefonsz\u00E1m":"\u002B36303214567","emailc\u00EDm":"ferenc.varga@example.com","zsebp\u00E9nz":5500,"telefonT\u00EDpus":"iphone"},{"n\u00E9v":{"keresztn\u00E9v":"Gizella","vezet\u00E9kn\u00E9v":"Kiss"},"telefonsz\u00E1m":"\u002B36307582931","emailc\u00EDm":"gizella.kiss@example.com","zsebp\u00E9nz":4500,"telefonT\u00EDpus":"android"},{"n\u00E9v":{"keresztn\u00E9v":"Hunor","vezet\u00E9kn\u00E9v":"Moln\u00E1r"},"telefonsz\u00E1m":"\u002B36306589742","emailc\u00EDm":"hunor.molnar@example.com","zsebp\u00E9nz":6500,"telefonT\u00EDpus":"iphone"},{"n\u00E9v":{"keresztn\u00E9v":"Ildik\u00F3","vezet\u00E9kn\u00E9v":"N\u00E9meth"},"telefonsz\u00E1m":"\u002B36301234567","emailc\u00EDm":"ildiko.nemeth@example.com","zsebp\u00E9nz":7500,"telefonT\u00EDpus":"android"},{"n\u00E9v":{"keresztn\u00E9v":"J\u00E1nos","vezet\u00E9kn\u00E9v":"Kiss"},"telefonsz\u00E1m":"\u002B36306512345","emailc\u00EDm":"janos.kiss@example.com","zsebp\u00E9nz":9000,"telefonT\u00EDpus":"iphone"},{"n\u00E9v":{"keresztn\u00E9v":"Lajo","vezet\u00E9kn\u00E9v":"Varga"},"telefonsz\u00E1m":"\u002B36302222222","emailc\u00EDm":"VargaL@example.com","zsebp\u00E9nz":170000,"telefonT\u00EDpus":"iphone"}]
+[
+  {
+    "név": {
+      "keresztnév": "Anna",
+      "vezetéknév": "Nagy"
+    },
+    "telefonszám": "+36301234567",
+    "emailcím": "anna.nagy@example.com",
+    "zsebpénz": 5000,
+    "telefonTípus": "android"
+  },
+  {
+    "név": {
+      "keresztnév": "Bence",
+      "vezetéknév": "Kovács"
+    },
+    "telefonszám": "+36304567890",
+    "emailcím": "bence.kovacs@example.com",
+    "zsebpénz": 7000,
+    "telefonTípus": "iphone"
+  },
+  {
+    "név": {
+      "keresztnév": "Csenge",
+      "vezetéknév": "Tóth"
+    },
+    "telefonszám": "+36307894561",
+    "emailcím": "csenge.toth@example.com",
+    "zsebpénz": 4000,
+    "telefonTípus": "android"
+  },
+  {
+    "név": {
+      "keresztnév": "Dávid",
+      "vezetéknév": "Szabó"
+    },
+    "telefonszám": "+36306543210",
+    "emailcím": "david.szabo@example.com",
+    "zsebpénz": 6000,
+    "telefonTípus": "iphone"
+  },
+  {
+    "név": {
+      "keresztnév": "Eszter",
+      "vezetéknév": "Horváth"
+    },
+    "telefonszám": "+36309876543",
+    "emailcím": "eszter.horvath@example.com",
+    "zsebpénz": 8000,
+    "telefonTípus": "android"
+  },
+  {
+    "név": {
+      "keresztnév": "Ferenc",
+      "vezetéknév": "Varga"
+    },
+    "telefonszám": "+36303214567",
+    "emailcím": "ferenc.varga@example.com",
+    "zsebpénz": 5500,
+    "telefonTípus": "iphone"
+  },
+  {
+    "név": {
+      "keresztnév": "Gizella",
+      "vezetéknév": "Kiss"
+    },
+    "telefonszám": "+36307582931",
+    "emailcím": "gizella.kiss@example.com",
+    "zsebpénz": 4500,
+    "telefonTípus": "android"
+  },
+  {
+    "név": {
+      "keresztnév": "Hunor",
+      "vezetéknév": "Molnár"
+    },
+    "telefonszám": "+36306589742",
+    "emailcím": "hunor.molnar@example.com",
+    "zsebpénz": 6500,
+    "telefonTípus": "iphone"
+  },
+  {
+    "név": {
+      "keresztnév": "Ildikó",
+      "vezetéknév": "Németh"
+    },
+    "telefonszám": "+36301234567",
+    "emailcím": "ildiko.nemeth@example.com",
+    "zsebpénz": 7500,
+    "telefonTípus": "android"
+  },
+  {
+    "név": {
+      "keresztnév": "János",
+      "vezetéknév": "Kiss"
+    },
+    "telefonszám": "+36306512345",
+    "emailcím": "janos.kiss@example.com",
+    "zsebpénz": 9000,
+    "telefonTípus": "iphone"
+  },
+  {
+    "név": {
+      "keresztnév": "Attila",
+      "vezetéknév": "Varga"
+    },
+    "telefonszám": "+361231230",
+    "emailcím": "varga.attila@example.com",
+    "zsebpénz": 12500,
+    "telefonTípus": "iphone"
+  }
+]
