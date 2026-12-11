@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Diakok_JSON_RB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+416250932c09ebfac77e5359bb37e8a2f30d0e7d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+40bc31890f1234200c88dd5bf4632f4017ef618e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Diakok_JSON_RB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Diakok_JSON_RB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

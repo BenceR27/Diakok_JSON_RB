@@ -31,6 +31,16 @@
   },
   {
     "név": {
+      "keresztnév": "Dávid",
+      "vezetéknév": "Szabó"
+    },
+    "telefonszám": "+36306543210",
+    "emailcím": "david.szabo@example.com",
+    "zsebpénz": 6000,
+    "telefonTípus": "iphone"
+  },
+  {
+    "név": {
       "keresztnév": "Eszter",
       "vezetéknév": "Horváth"
     },
@@ -42,11 +52,11 @@
   {
     "név": {
       "keresztnév": "Ferenc",
-      "vezetéknév": "Varga"
+      "vezetéknév": "Tóth"
     },
     "telefonszám": "+36303214567",
-    "emailcím": "ferenc.varga@example.com",
-    "zsebpénz": 5500,
+    "emailcím": "ferenc.toth@example.com",
+    "zsebpénz": 6500,
     "telefonTípus": "iphone"
   },
   {
